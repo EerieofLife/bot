@@ -1,0 +1,15 @@
+# Core
+streamlit>=1.31
+python-dotenv>=1.0
+pydantic>=2.6
+pyyaml>=6.0
+
+# ElasticSearch client (matches ES 8.x)
+elasticsearch>=8.12,<9
+
+# OpenAI (pin compatible with httpx)
+openai>=1.40.0
+httpx>=0.27.0
+
+# Token counting (optional but helpful for chunk sizing)
+tiktoken>=0.7.0
